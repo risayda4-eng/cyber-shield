@@ -1,0 +1,1051 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+<title>Cyber Shield</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d19;
+  color: #edf4ff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #1b2a40;
+  background: #0b1220;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  background: #102e50;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  border: 1px solid #168bff;
+}
+
+header h2 {
+  font-size: 19px;
+  color: #fff;
+}
+
+header p {
+  color: #8ca2bc;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px 15px 100px;
+}
+
+.welcome {
+  margin: 15px 0 22px;
+}
+
+.welcome h1 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #92a4bb;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.shield-card {
+  background: linear-gradient(135deg,#10294a,#101a31);
+  border: 1px solid #1761a0;
+  border-radius: 20px;
+  padding: 22px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.shield-icon {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.shield-card h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.shield-card p {
+  color: #a9bdd5;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.status {
+  display: inline-block;
+  background: #123b34;
+  color: #4ee5b0;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🛡️</div>
+  <div>
+    <h2>CYBER SHIELD</h2>
+    <p>YOUR DIGITAL SAFETY PARTNER</p>
+  </div>
+</header>
+
+<main>
+
+<section id="home" class="tab active">
+
+<div class="welcome">
+  <h1>Welcome, User 👋</h1>
+  <p>Protect your digital life. Stay alert. Stay secure.</p>
+</div>
+
+<div class="shield-card">
+  <div class="shield-icon">🛡️</div>
+  <h2>Cyber Shield</h2>
+  <p>Your security assistant is ready.<br>
+  Check suspicious links and improve password safety.</p>
+  <div class="status">● SECURITY TOOLS READY</div>
+</div>
+</section>
+</main>
+</body>
+</html>
+
+<style>
+
+/* SECURITY TOOLS DESIGN */
+
+.section-title {
+  font-size: 17px;
+  margin: 25px 0 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.tool {
+  background: #101a2a;
+  border: 1px solid #23344c;
+  border-radius: 16px;
+  padding: 17px 13px;
+  cursor: pointer;
+  transition: .2s;
+  min-height: 120px;
+}
+
+.tool:active {
+  transform: scale(.97);
+  border-color: #168bff;
+}
+
+.tool-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.tool h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.tool p {
+  color: #8fa3bc;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* PANELS */
+
+.panel {
+  background: #101a2a;
+  border: 1px solid #253750;
+  border-radius: 17px;
+  padding: 18px;
+  margin-top: 15px;
+}
+
+.panel h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  background: #080f1d;
+  color: white;
+  border: 1px solid #344760;
+  border-radius: 10px;
+  padding: 14px;
+  outline: none;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #2196ff;
+}
+
+button {
+  background: #1678e8;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  font-size: 14px;
+}
+
+button:active {
+  opacity: .8;
+}
+
+/* RESULT BOX */
+
+.result {
+  display: none;
+  background: #0a1423;
+  border: 1px solid #344760;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.result p {
+  margin-top: 5px;
+  color: #b7c6d8;
+}
+
+.green { color: #4ee5b0; }
+.yellow { color: #ffd166; }
+.red { color: #ff6878; }
+.blue { color: #5bb4ff; }
+
+/* PASSWORD METER */
+
+.meter {
+  height: 7px;
+  background: #26354b;
+  border-radius: 10px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: #ff6878;
+  transition: .3s;
+}
+
+/* SECURITY TIPS */
+
+.tip {
+  border-left: 3px solid #168bff;
+  padding: 12px;
+  background: #101c2e;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c4d3e5;
+}
+
+/* PAGE NAVIGATION */
+
+.tab {
+  display: none;
+}
+
+.tab.active {
+  display: block;
+}
+
+/* BOTTOM MENU */
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #0b1220;
+  border-top: 1px solid #253750;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 3px max(10px, env(safe-area-inset-bottom));
+  z-index: 10;
+}
+
+nav button {
+  width: 25%;
+  background: transparent;
+  color: #8498b3;
+  padding: 7px 2px;
+  font-size: 10px;
+}
+
+nav button span {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+nav button.active {
+  color: #46a9ff;
+}
+
+/* FOOTER */
+
+.small {
+  font-size: 11px;
+  color: #8498b3;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  color: #647a96;
+  font-size: 11px;
+  padding: 22px 5px;
+}
+
+@media(max-width:350px) {
+  .grid { gap: 8px; }
+  .tool { padding: 12px 9px; }
+}
+
+</style>
+
+
+<!-- SECURITY DASHBOARD -->
+
+<h2 class="section-title">Security Tools</h2>
+
+<div class="grid">
+
+  <div class="tool" onclick="showTab('links')">
+    <div class="tool-icon">🔗</div>
+    <h3>Link Checker</h3>
+    <p>Check suspicious website links</p>
+  </div>
+
+  <div class="tool" onclick="showTab('password')">
+    <div class="tool-icon">🔐</div>
+    <h3>Password Check</h3>
+    <p>Check password strength locally</p>
+  </div>
+
+  <div class="tool" onclick="showTab('otp')">
+    <div class="tool-icon">📲</div>
+    <h3>OTP Safety</h3>
+    <p>Learn how to protect OTP</p>
+  </div>
+
+  <div class="tool" onclick="showTab('tips')">
+    <div class="tool-icon">⚠️</div>
+    <h3>Fraud Alerts</h3>
+    <p>Learn about online scams</p>
+  </div>
+
+</div>
+
+<h2 class="section-title">Security Reminder</h2>
+
+<div class="tip">
+  Never share your OTP, UPI PIN or banking password with anyone.
+</div>
+
+<div class="tip">
+  Avoid clicking unknown links received through SMS or WhatsApp.
+</div>
+
+</section>
+</main>
+
+</body>
+</html>
+
+<!-- LINK CHECKER PAGE -->
+
+<section id="links" class="tab">
+
+<h2 class="section-title">🔗 Suspicious Link Checker</h2>
+
+<div class="panel">
+  <h3>Check a Website URL</h3>
+
+  <p class="small">
+    Paste a link to check for common suspicious patterns.
+  </p>
+
+  <input
+    id="urlInput"
+    type="text"
+    placeholder="https://example.com"
+  >
+
+  <button onclick="checkLink()">
+    CHECK LINK
+  </button>
+
+  <div id="linkResult" class="result"></div>
+
+  <p class="small">
+    This is a basic heuristic check, not a live malware
+    or phishing database. Do not open suspicious links
+    just to test them.
+  </p>
+</div>
+
+</section>
+
+
+<!-- PASSWORD CHECKER PAGE -->
+
+<section id="password" class="tab">
+
+<h2 class="section-title">🔐 Password Security</h2>
+
+<div class="panel">
+
+  <h3>Check Password Strength</h3>
+
+  <input
+    id="passInput"
+    type="password"
+    placeholder="Enter a test password"
+  >
+
+  <button onclick="checkPassword()">
+    CHECK PASSWORD
+  </button>
+
+  <div class="meter">
+    <div class="meter-fill" id="meterFill"></div>
+  </div>
+
+  <div id="passResult" class="result"></div>
+
+  <p class="small">
+    Password stays in this page and is not sent to a server.
+    For safety, use a test password, not your actual
+    banking password.
+  </p>
+
+</div>
+
+</section>
+
+
+<!-- OTP SAFETY PAGE -->
+
+<section id="otp" class="tab">
+
+<h2 class="section-title">📲 OTP Protection Guide</h2>
+
+<div class="panel">
+
+  <h3>How to Protect Your OTP</h3>
+
+  <div class="tip">
+    <b class="green">01. Never Share OTP</b><br>
+    No genuine bank employee needs your OTP over phone.
+  </div>
+
+  <div class="tip">
+    <b class="green">02. Check Messages</b><br>
+    Read the SMS carefully before entering any OTP.
+  </div>
+
+  <div class="tip">
+    <b class="green">03. Avoid Fake Calls</b><br>
+    Fraudsters may pretend to be bank or government staff.
+  </div>
+
+  <div class="tip">
+    <b class="green">04. Never Share Screen</b><br>
+    Do not allow unknown people to access your phone remotely.
+  </div>
+
+  <div class="tip">
+    <b class="green">05. Report Fraud Quickly</b><br>
+    In India, call 1930 for financial cyber fraud
+    and report at cybercrime.gov.in.
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- FRAUD ALERTS PAGE -->
+
+<section id="tips" class="tab">
+
+<h2 class="section-title">
+  ⚠️ Fraud Alerts & Safety Tips
+</h2>
+
+<div class="panel">
+
+  <div class="tip">
+    <b class="red">Fake Job Scams</b><br>
+    Be careful if someone asks you to pay money
+    to get a job.
+  </div>
+
+  <div class="tip">
+    <b class="red">UPI Payment Scams</b><br>
+    You do not need to enter your UPI PIN to receive money.
+  </div>
+
+  <div class="tip">
+    <b class="red">Fake Customer Care</b><br>
+    Find customer care numbers from official websites only.
+  </div>
+
+  <div class="tip">
+    <b class="red">Remote Access Scams</b><br>
+    Never install unknown APK files or remote access
+    apps at someone's request.
+  </div>
+
+  <div class="tip">
+    <b class="red">Lottery Scams</b><br>
+    Do not pay fees to claim an unexpected lottery prize.
+  </div>
+
+  <div class="tip">
+    <b class="red">Social Media Scams</b><br>
+    Never share your login code with people claiming
+    to help recover an account.
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT PAGE -->
+
+<section id="about" class="tab">
+
+<h2 class="section-title">About Cyber Shield</h2>
+
+<div class="panel">
+
+  <div class="shield-icon">🛡️</div>
+
+  <h3>CYBER SHIELD</h3>
+
+  <p class="small">
+    A digital safety learning and basic security
+    checking application.
+  </p>
+
+  <div class="tip">
+    Version: 1.0.0
+  </div>
+
+  <div class="tip">
+    Developer: Cyber Shield Project
+  </div>
+
+  <div class="tip">
+    Purpose: Help users understand common online threats.
+  </div>
+
+  <p class="small">
+    Cyber Shield is an independent educational project.
+    It is not an antivirus and does not guarantee protection
+    against cyber attacks.
+  </p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+  CYBER SHIELD © 2026<br>
+  Think Before You Click. Stay Protected.
+</footer>
+
+
+<!-- BOTTOM NAVIGATION -->
+
+<nav>
+
+  <button class="active" onclick="showTab('home',this)">
+    <span>🏠</span>
+    Home
+  </button>
+
+  <button onclick="showTab('links',this)">
+    <span>🔗</span>
+    Links
+  </button>
+
+  <button onclick="showTab('password',this)">
+    <span>🔐</span>
+    Password
+  </button>
+
+  <button onclick="showTab('about',this)">
+    <span>⚙️</span>
+    About
+  </button>
+
+</nav>
+
+<!-- JAVASCRIPT START -->
+
+<script>
+
+// ==================================
+// 1. TAB NAVIGATION
+// ==================================
+
+function showTab(id, btn) {
+
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.classList.remove('active');
+  });
+
+  document.getElementById(id).classList.add('active');
+
+  document.querySelectorAll('nav button').forEach(button => {
+    button.classList.remove('active');
+  });
+
+  if(btn) {
+    btn.classList.add('active');
+  } else {
+
+    const map = {
+      home: 0,
+      links: 1,
+      password: 2,
+      about: 3
+    };
+
+    document.querySelectorAll('nav button')[
+      map[id] ?? 0
+    ].classList.add('active');
+
+  }
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+
+}
+
+
+// ==================================
+// 2. SAFE HTML OUTPUT
+// ==================================
+
+function escapeHTML(text) {
+
+  return text.replace(/[&<>"']/g, c => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[c]);
+
+}
+
+
+// ==================================
+// 3. LINK CHECKER
+// ==================================
+
+function checkLink() {
+
+  const input = document.getElementById('urlInput');
+  const result = document.getElementById('linkResult');
+
+  let value = input.value.trim();
+
+  result.style.display = 'block';
+
+  if(!value) {
+
+    result.innerHTML =
+      '<span class="yellow">Please enter a website URL.</span>';
+
+    return;
+  }
+
+  if(/\s/.test(value)) {
+
+    result.innerHTML =
+      '<span class="red">Invalid URL: spaces are not allowed.</span>';
+
+    return;
+  }
+
+  if(!/^https?:\/\//i.test(value)) {
+    value = 'https://' + value;
+  }
+
+  let url;
+
+  try {
+
+    url = new URL(value);
+
+  } catch(e) {
+
+    result.innerHTML =
+      '<span class="red">Invalid website URL.</span>';
+
+    return;
+  }
+
+  if(
+    !['http:','https:'].includes(url.protocol) ||
+    !url.hostname.includes('.') ||
+    url.hostname.startsWith('.') ||
+    url.hostname.endsWith('.')
+  ) {
+
+    result.innerHTML =
+      '<span class="red">Invalid website address.</span>';
+
+    return;
+  }
+
+  const host = url.hostname.toLowerCase();
+
+  const full = (
+    host + url.pathname + url.search
+  ).toLowerCase();
+
+  let warnings = [];
+
+  if(url.username || url.password) {
+    warnings.push(
+      'URL contains embedded login credentials.'
+    );
+  }
+
+  if(url.protocol !== 'https:') {
+    warnings.push(
+      'Website does not use HTTPS encryption.'
+    );
+  }
+
+  if(/^\d{1,3}(\.\d{1,3}){3}$/.test(host)) {
+    warnings.push(
+      'Website uses a direct IP address.'
+    );
+  }
+
+  if(host.includes('xn--')) {
+    warnings.push(
+      'Internationalized domain name detected.'
+    );
+  }
+
+  if(host.split('.').length > 4) {
+    warnings.push(
+      'Unusually long subdomain structure.'
+    );
+  }
+
+  if(host.includes('-')) {
+    warnings.push(
+      'Domain contains hyphens.'
+    );
+  }
+
+  if(host.length > 45) {
+    warnings.push(
+      'Unusually long domain name.'
+    );
+  }
+
+  if(
+    /login|verify|update|banking|wallet|secure|account|password|claim|reward/i.test(full)
+  ) {
+
+    warnings.push(
+      'Contains words sometimes used in phishing links.'
+    );
+
+  }
+
+  const shorteners = [
+    'bit.ly',
+    'tinyurl.com',
+    't.co',
+    'is.gd',
+    'cutt.ly',
+    'shorturl.at'
+  ];
+
+  if(shorteners.includes(host)) {
+
+    warnings.push(
+      'URL uses a link shortening service.'
+    );
+
+  }
+
+  const suspiciousTlds = [
+    '.zip',
+    '.mov',
+    '.click',
+    '.top',
+    '.xyz'
+  ];
+
+  if(
+    suspiciousTlds.some(tld => host.endsWith(tld))
+  ) {
+
+    warnings.push(
+      'Domain uses a TLD that deserves extra scrutiny.'
+    );
+
+  }
+
+  if(warnings.length > 0) {
+
+    result.innerHTML =
+
+      '<b class="yellow">⚠️ CAUTION: Suspicious patterns found</b>' +
+
+      '<p><b>Website:</b> ' +
+      escapeHTML(host) +
+      '</p>' +
+
+      '<p>' +
+      warnings.map(w => '• ' + escapeHTML(w)).join('<br>') +
+      '</p>' +
+
+      '<p class="yellow">' +
+      'Do not enter personal or banking details until independently verified.' +
+      '</p>' +
+
+      '<p>These are warning signs, not proof of fraud.</p>';
+
+  } else {
+
+    result.innerHTML =
+
+      '<b class="blue">ℹ️ No basic warning patterns detected</b>' +
+
+      '<p>Website: ' +
+      escapeHTML(host) +
+      '</p>' +
+
+      '<p>This does NOT mean the website is safe. ' +
+      'New or sophisticated scams may not be detected.</p>';
+
+  }
+
+}
+
+
+// ==================================
+// 4. PASSWORD STRENGTH CHECKER
+// ==================================
+
+function checkPassword() {
+
+  const password =
+    document.getElementById('passInput').value;
+
+  const result =
+    document.getElementById('passResult');
+
+  const meter =
+    document.getElementById('meterFill');
+
+  result.style.display = 'block';
+
+  if(!password) {
+
+    result.innerHTML =
+      '<span class="yellow">Enter a test password first.</span>';
+
+    meter.style.width = '0%';
+
+    return;
+  }
+
+  let score = 0;
+
+  if(password.length >= 8) score++;
+
+  if(password.length >= 12) score++;
+
+  if(/[a-z]/.test(password)) score++;
+
+  if(/[A-Z]/.test(password)) score++;
+
+  if(/[0-9]/.test(password)) score++;
+
+  if(/[^A-Za-z0-9]/.test(password)) score++;
+
+  const common = [
+    'password',
+    'password123',
+    '12345678',
+    'qwerty123',
+    'admin123',
+    'letmein'
+  ];
+
+  const weak =
+    common.includes(password.toLowerCase());
+
+  let label = '';
+  let color = '';
+
+  if(weak || score <= 2) {
+
+    label = 'Weak';
+    color = '#ff6878';
+
+  } else if(score <= 4) {
+
+    label = 'Medium';
+    color = '#ffd166';
+
+  } else {
+
+    label = 'Strong pattern';
+    color = '#4ee5b0';
+
+  }
+
+  meter.style.width =
+    (score / 6 * 100) + '%';
+
+  meter.style.background = color;
+
+  result.innerHTML =
+
+    '<b style="color:' + color + '">' +
+    'Password assessment: ' + label +
+    '</b>' +
+
+    '<p>Length: ' +
+    password.length +
+    ' characters</p>' +
+
+    '<p>Suggestions:</p>' +
+
+    '<p>' +
+
+    (
+      password.length < 12
+      ? '• Use at least 12 characters.<br>'
+      : ''
+    ) +
+
+    (
+      !/[A-Z]/.test(password)
+      ? '• Add uppercase letters.<br>'
+      : ''
+    ) +
+
+    (
+      !/[a-z]/.test(password)
+      ? '• Add lowercase letters.<br>'
+      : ''
+    ) +
+
+    (
+      !/[0-9]/.test(password)
+      ? '• Add numbers.<br>'
+      : ''
+    ) +
+
+    (
+      !/[^A-Za-z0-9]/.test(password)
+      ? '• Add special characters.<br>'
+      : ''
+    ) +
+
+    (
+      weak
+      ? '• Avoid common passwords.<br>'
+      : ''
+    ) +
+
+    '</p>' +
+
+    '<p>This is a basic strength estimate, ' +
+    'not a guarantee against password attacks.</p>';
+
+}
+
+
+// ==================================
+// 5. INITIAL APP SETUP
+// ==================================
+
+document.addEventListener('DOMContentLoaded', function() {
+
+  showTab('home');
+
+});
+
+</script>
+
+<!-- END OF JAVASCRIPT -->
+
+
+</body>
+</html>
